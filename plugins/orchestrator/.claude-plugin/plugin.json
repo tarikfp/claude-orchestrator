@@ -1,0 +1,11 @@
+{
+  "name": "orchestrator",
+  "description": "Token-efficient orchestration: route bulk work to Codex (gpt-5.5) and cheap Claude models, keep the main-loop model for planning, judgment, and taste.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Tarık Pınarcı",
+    "url": "https://github.com/tarikfp"
+  },
+  "homepage": "https://github.com/tarikfp/claude-orchestrator",
+  "keywords": ["codex", "orchestration", "model-routing", "subagents", "token-efficiency"]
+}

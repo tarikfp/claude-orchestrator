@@ -1,0 +1,23 @@
+{
+  "name": "claude-orchestrator",
+  "owner": {
+    "name": "Tarık Pınarcı",
+    "url": "https://github.com/tarikfp"
+  },
+  "metadata": {
+    "description": "Token-efficient orchestration for Claude Code: route work across Codex (gpt-5.5) and Claude models.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "orchestrator",
+      "description": "Makes Claude a token-efficient orchestrator: bulk/mechanical work goes to Codex (gpt-5.5) and cheap Claude models; Fable/Opus tokens are reserved for planning, judgment, and taste.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Tarık Pınarcı",
+        "url": "https://github.com/tarikfp"
+      },
+      "source": "./plugins/orchestrator"
+    }
+  ]
+}
