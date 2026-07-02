@@ -44,9 +44,11 @@ Skills auto-trigger from their descriptions, but a short standing instruction ma
 
 Be a token-efficient orchestrator. Before dispatching subagents/workflows, or before doing
 bulk implementation, migration, data-analysis, or log-digging work yourself, load the
-`orchestrator:model-routing` skill and route per its doctrine. Bulk mechanical work goes to
-Codex (gpt-5.5) via the `orchestrator:codex-delegate` skill; always verify delegated output
-before reporting done.
+`orchestrator:model-routing` skill and route per its doctrine. Route by the nature of the
+work, not one default: bulk mechanical/clear-spec work goes to Codex (gpt-5.5) via the
+`orchestrator:codex-delegate` skill; frontend/UI and anything user-facing (copy, API design)
+needs taste — use opus-4.8 (preferred for frontend) or sonnet-5 subagents, never unreviewed
+Codex output. Always verify delegated output against the plan before reporting done.
 ```
 
 ## Usage examples
