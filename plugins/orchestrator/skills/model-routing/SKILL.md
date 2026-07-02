@@ -38,7 +38,8 @@ Each cycle: **find work** (from the state file) → **hand it to an executor** (
 - **These are defaults, not limits.** You have standing permission to escalate: if a cheaper model's output doesn't meet the bar, rerun or redo the work with a smarter model without asking. Judge the output, not the price tag. Escalating costs less than shipping mediocre work.
 - **For anything that ships, when axes conflict: intelligence > taste > cost.** Cost is a tie-breaker only.
 - **Bulk/mechanical work** (clear-spec implementation, migrations, refactors across many files, data analysis, log digging, large-file summarization): **gpt-5.5 via Codex** — it's effectively free and highly steerable. Load the `codex-delegate` skill for mechanics.
-- **Codebase exploration / fan-out searches**: Explore or general-purpose agents on **sonnet** (haiku only for pure grep-and-report sweeps). For deep read-heavy analysis of a large area, `codex exec` in read-only sandbox is also a good fit.
+- **Codebase exploration / fan-out searches**: Explore or general-purpose agents on **sonnet**. For deep read-heavy analysis of a large area, `codex exec` in read-only sandbox is also a good fit.
+- **Never hand Haiku real work.** No implementation, no analysis, no anything whose output ships or informs a decision. Its only acceptable role is a mechanical relay with zero judgment — e.g. the `codex-runner` shim, which just formats a prompt, runs a command, and echoes the result.
 - **Anything user-facing** (UI, copy, API design, paywall/onboarding text): needs taste ≥ 7 → **sonnet-5, opus-4.8, or keep it yourself**. Don't ship Codex-written UI copy unreviewed.
 - **Reviews of plans/implementations**: fable-5 or opus-4.8; add `codex review` as an independent second perspective — it's cheap and catches different things.
 - **Deep debugging, ambiguous architecture, judgment calls, final integration**: keep on the main loop.
